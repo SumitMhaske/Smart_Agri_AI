@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "my-agri-project-492016",
+  "private_key_id": "e2f6bff2193e2bf7ca9ca16d444e80c59dd0bf60",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDDF3fFsC5U36zJ\n/qOdnuI/Wb251CuUi/pkxKIrLnb2UQE/O0Nysq/+spOpj2TUuMl6hnxbNyTf21IR\n7aeR4cDOnhca3h+XPzVVwkm98SKni6oqfb19li99mpcaykZ1qbixbZSf9JVpVbyY\nkuzkponhGlnc0hAe3JZfAuO6v9zTVQhW+0snDpqm3LIE3hMvo7fe0jUdX5Hd0AgV\nZ/bIUrMqxOtVH5PxcPt1vo3+XClVfIykVycZzu2xcIWuV2+n8RxUREMC68lJiVAZ\nKmqCRUkgy/w829c0cY7nadtojyd/S3kTaP2e0T0bRzpbiVJlAAqnz55ZEwRB9ym8\nah2KOwUbAgMBAAECggEACCWEujE/M2Abu7DxwsqNsWOH8/3oy/fZvuIke3Uh6+s6\nCBqWGHC0aghUTjJPXZVRzyyqfgycHOpFpRCtfKlWqcoZi4+sS16NAEXFWonP4/sw\nYecvmyeYWBW1KvM4uf/FAfO3ecPMMW0ucO3sYn0/KLKMVMJDgLu+s7z6fCPi5Bgy\n32CSHg3L3PUls6QdTpMJxX1PBbAxL70ihONbUqEwi0kfKFjf3QJlaiOqAu1hCqSa\nZMkGrOwyDqcaIExOXt2uVvagZjv52T3GywJ6pMYpOndGpy9i7yK/IOckAA1tr9cc\nSnx6npfKe0uajQt7MGR2EZ12SnJdV9yRghPgz1zxQQKBgQDvD1fZkbHOXsfnhm+X\nUFcyAbkxXa1gFtTk+aPV/yDVnw7P8mlIqSmcU8+YZ/lZEIMx643v0Eh3ZgHMWrd1\nzsoPIaYgDEskCf3h9oWkHnrM1U5dmJ5bTB/DziEqe7hK1eHVaKfiaalmZ4DVtItH\nMTPWzEbz4kzQxn2x8FwHeE5qsQKBgQDQ6oUuu/kmU1Y13xyDOqDeHsoj1bipJX5D\nKS+PS1xZepfB0dcD00L3b2l9C/9JAIhhY7b+erXkGU8YbIeXhFWGHyHoIw6lYkDn\nO6gszBx+G2yNYuFM5jqhyO9tdidVpufpfShGowAzNatHl8XVNTPOgrXjSQA345EJ\nqn+w3RBHiwKBgFYI7ZLtrlIZJlSau1p3nYnvuNidYCIu1Vu6xE3lzclTvx7znRR7\nXPBX8WRmNwTovm6e2awvB4WA/rCvDUumqm2brI/oHLrRpb9G233fQk6pjdR9crBk\nyyHK84C4mfDE3MvTKGiBomeqZGGE4oMyn/dz+S0YipCwftglKtm9YGthAoGAF6TD\nB+P8MYsy8YvblTp4ZEsFw4J3kKUOohkyKbx0qifGrwfJlsQ9CvXP8Xf/H0rxJFx9\npFVM6pC2s+PsgIhYiYJSewwkpzD0eXb19IPxIZCG+4VaTDKuJgswlanOj9IA4xro\nCP5/kkwbo1GY8SVBRLjkTuG/JZQaoQZrxx9trTsCgYEAqiKUxfpCJjMDFwbqRmCy\no6fVFRahzsdgi9XvvoEYQT9QWAJ7sB0vH4Z3Msyr0vnbITwynH9IQ5oWtYRQdc6O\nW37xxeST4G+LjNnMegrdZoLDrGT8B6Fc0VKZPTKg3fjRAFq+qCxyh7f47QFIqZ1M\nPC0R5Q1mOzgOMQVFsO0nE2I=\n-----END PRIVATE KEY-----\n",
+  "client_email": "agri-ai-service@my-agri-project-492016.iam.gserviceaccount.com",
+  "client_id": "114741628790455414783",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/agri-ai-service%40my-agri-project-492016.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

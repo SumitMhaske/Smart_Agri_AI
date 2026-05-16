@@ -1,0 +1,72 @@
+{
+  "Pune": {
+    "n": 75,
+    "p": 42,
+    "k": 38,
+    "ph": 6.4,
+    "rainfall": 750,
+    "temperature": 24.5,
+    "lat": 18.5204,
+    "lon": 73.8567
+  },
+  "Kolhapur": {
+    "n": 68,
+    "p": 38,
+    "k": 35,
+    "ph": 6.2,
+    "rainfall": 1100,
+    "temperature": 26.0,
+    "lat": 16.705,
+    "lon": 74.2433
+  },
+  "Nashik": {
+    "n": 72,
+    "p": 40,
+    "k": 36,
+    "ph": 6.5,
+    "rainfall": 1030,
+    "temperature": 23.8,
+    "lat": 19.9975,
+    "lon": 73.7898
+  },
+  "Nagpur": {
+    "n": 70,
+    "p": 36,
+    "k": 34,
+    "ph": 6.3,
+    "rainfall": 1200,
+    "temperature": 27.2,
+    "lat": 21.1458,
+    "lon": 79.0882
+  },
+  "Ahmednagar": {
+    "n": 65,
+    "p": 35,
+    "k": 32,
+    "ph": 6.6,
+    "rainfall": 550,
+    "temperature": 25.5,
+    "lat": 19.0948,
+    "lon": 74.748
+  },
+  "Satara": {
+    "n": 70,
+    "p": 39,
+    "k": 36,
+    "ph": 6.1,
+    "rainfall": 900,
+    "temperature": 24.0,
+    "lat": 17.6805,
+    "lon": 73.9933
+  },
+  "Sangli": {
+    "n": 66,
+    "p": 37,
+    "k": 33,
+    "ph": 6.4,
+    "rainfall": 680,
+    "temperature": 25.8,
+    "lat": 16.8524,
+    "lon": 74.5815
+  }
+}

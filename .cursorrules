@@ -1,0 +1,9 @@
+# Project Rules: Agri-Smart District System
+- **Tech Stack**: Backend: Python (Flask), Frontend: React.js with Tailwind CSS, ML: Scikit-learn & TensorFlow.
+- **District Focus**: Prioritize data and logic for Maharashtra districts (e.g., Pune, Kolhapur, Nashik).
+- **Coding Style**: 
+    - Use Functional Components in React with Hooks (useState, useEffect).
+    - Use Modular Python: Keep routes in `/routes`, business logic in `/services`, and ML models in `/models`.
+- **Naming Convention**: Use camelCase for Frontend files and snake_case for Backend files.
+- **Error Handling**: Always wrap ML model loading and API calls in try-except blocks.
+- **Performance**: Use lightweight models (MobileNetV2) to ensure the web app remains responsive.

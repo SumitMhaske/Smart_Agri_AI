@@ -1,0 +1,352 @@
+{
+  "pune": [
+    {
+      "name": "Sugarcane",
+      "avg_yield": 80,
+      "market_price": 3000,
+      "cost_of_cultivation": 120000,
+      "tips": [
+        "Use drip irrigation for water efficiency",
+        "Ensure proper spacing (1.5m x 0.5m)",
+        "Sell to cooperative mills for better prices",
+        "Apply balanced NPK fertilizers"
+      ]
+    },
+    {
+      "name": "Onion",
+      "avg_yield": 25,
+      "market_price": 2000,
+      "cost_of_cultivation": 35000,
+      "tips": [
+        "Plant in Rabi season for better yields",
+        "Use certified seeds for disease resistance",
+        "Store in proper ventilation to avoid spoilage",
+        "Market through APMC for better rates"
+      ]
+    },
+    {
+      "name": "Tomato",
+      "avg_yield": 30,
+      "market_price": 1500,
+      "cost_of_cultivation": 40000,
+      "tips": [
+        "Use staking for better fruit quality",
+        "Apply mulching to conserve moisture",
+        "Regular pest monitoring required",
+        "Harvest at proper maturity for market value"
+      ]
+    },
+    {
+      "name": "Wheat",
+      "avg_yield": 35,
+      "market_price": 2200,
+      "cost_of_cultivation": 45000,
+      "tips": [
+        "Sow in November for optimal growth",
+        "Use certified varieties like HD-2967",
+        "Apply irrigation at critical stages",
+        "Timely harvesting to avoid losses"
+      ]
+    }
+  ],
+  "kolhapur": [
+    {
+      "name": "Sugarcane",
+      "avg_yield": 85,
+      "market_price": 3100,
+      "cost_of_cultivation": 125000,
+      "tips": [
+        "Use high-yielding varieties like CO-86032",
+        "Apply organic manure for better soil health",
+        "Follow proper intercropping patterns",
+        "Harvest at proper maturity for maximum sugar recovery"
+      ]
+    },
+    {
+      "name": "Rice",
+      "avg_yield": 45,
+      "market_price": 2500,
+      "cost_of_cultivation": 55000,
+      "tips": [
+        "Use SRI method for water conservation",
+        "Apply balanced fertilizers in split doses",
+        "Control weeds in early growth stages",
+        "Use certified quality seeds"
+      ]
+    },
+    {
+      "name": "Groundnut",
+      "avg_yield": 20,
+      "market_price": 4500,
+      "cost_of_cultivation": 60000,
+      "tips": [
+        "Use well-drained sandy loam soil",
+        "Apply gypsum for better pod development",
+        "Timely irrigation at flowering stage",
+        "Dig when 75% pods mature"
+      ]
+    },
+    {
+      "name": "Turmeric",
+      "avg_yield": 25,
+      "market_price": 8000,
+      "cost_of_cultivation": 120000,
+      "tips": [
+        "Use raised beds for better drainage",
+        "Apply organic manure before planting",
+        "Harvest after 7-9 months when leaves turn yellow",
+        "Post-harvest processing increases value"
+      ]
+    }
+  ],
+  "nashik": [
+    {
+      "name": "Grapes",
+      "avg_yield": 15,
+      "market_price": 6000,
+      "cost_of_cultivation": 150000,
+      "tips": [
+        "Use trellis system for proper training",
+        "Prune regularly for better fruit quality",
+        "Implement drip irrigation with fertigation",
+        "Harvest at proper sugar content for wine making"
+      ]
+    },
+    {
+      "name": "Onion",
+      "avg_yield": 28,
+      "market_price": 2100,
+      "cost_of_cultivation": 38000,
+      "tips": [
+        "Use storage varieties for better market timing",
+        "Follow proper curing process",
+        "Monitor for thrips and purple blotch",
+        "Export quality grading increases profits"
+      ]
+    },
+    {
+      "name": "Tomato",
+      "avg_yield": 32,
+      "market_price": 1600,
+      "cost_of_cultivation": 42000,
+      "tips": [
+        "Greenhouse cultivation reduces disease risk",
+        "Use hybrid varieties for higher yields",
+        "Implement integrated pest management",
+        "Processing varieties add value"
+      ]
+    },
+    {
+      "name": "Maize",
+      "avg_yield": 40,
+      "market_price": 1800,
+      "cost_of_cultivation": 35000,
+      "tips": [
+        "Use high-yielding hybrid varieties",
+        "Apply nitrogen in split doses",
+        "Ensure proper plant density",
+        "Harvest at proper moisture content"
+      ]
+    }
+  ],
+  "nagpur": [
+    {
+      "name": "Cotton",
+      "avg_yield": 12,
+      "market_price": 5500,
+      "cost_of_cultivation": 45000,
+      "tips": [
+        "Use Bt varieties for pest resistance",
+        "Follow proper spacing (90cm x 60cm)",
+        "Timely picking for better fiber quality",
+        "Market through cotton corporation for better prices"
+      ]
+    },
+    {
+      "name": "Orange",
+      "avg_yield": 18,
+      "market_price": 4000,
+      "cost_of_cultivation": 80000,
+      "tips": [
+        "Use drip irrigation for water efficiency",
+        "Apply balanced fertilizers season-wise",
+        "Proper pruning improves fruit quality",
+        "Integrated pest management essential"
+      ]
+    },
+    {
+      "name": "Soybean",
+      "avg_yield": 20,
+      "market_price": 3500,
+      "cost_of_cultivation": 30000,
+      "tips": [
+        "Use early maturing varieties",
+        "Inoculate seeds with Rhizobium culture",
+        "Apply irrigation at flowering and pod filling",
+        "Harvest when pods turn brown"
+      ]
+    },
+    {
+      "name": "Wheat",
+      "avg_yield": 38,
+      "market_price": 2300,
+      "cost_of_cultivation": 48000,
+      "tips": [
+        "Use heat-tolerant varieties",
+        "Apply zinc sulfate for better yields",
+        "Timely sowing crucial for good yields",
+        "Proper storage prevents post-harvest losses"
+      ]
+    }
+  ],
+  "ahmednagar": [
+    {
+      "name": "Sugarcane",
+      "avg_yield": 75,
+      "market_price": 2900,
+      "cost_of_cultivation": 115000,
+      "tips": [
+        "Use drought-tolerant varieties",
+        "Apply organic amendments for soil health",
+        "Follow proper irrigation scheduling",
+        "Inter cropping with pulses increases income"
+      ]
+    },
+    {
+      "name": "Jowar",
+      "avg_yield": 25,
+      "market_price": 2000,
+      "cost_of_cultivation": 25000,
+      "tips": [
+        "Use drought-tolerant hybrid varieties",
+        "Apply line sowing for better management",
+        "Timely weed control essential",
+        "Multi-cut varieties provide fodder"
+      ]
+    },
+    {
+      "name": "Bajra",
+      "avg_yield": 20,
+      "market_price": 1800,
+      "cost_of_cultivation": 20000,
+      "tips": [
+        "Suitable for rainfed conditions",
+        "Use improved varieties like HHB-67",
+        "Apply farmyard manure for better yields",
+        "Timely harvesting prevents losses"
+      ]
+    },
+    {
+      "name": "Pulses",
+      "avg_yield": 15,
+      "market_price": 4500,
+      "cost_of_cultivation": 35000,
+      "tips": [
+        "Use Rhizobium culture for nitrogen fixation",
+        "Apply gypsum for better pod development",
+        "Timely irrigation at flowering stage",
+        "Market through government procurement schemes"
+      ]
+    }
+  ],
+  "satara": [
+    {
+      "name": "Sugarcane",
+      "avg_yield": 82,
+      "market_price": 3050,
+      "cost_of_cultivation": 122000,
+      "tips": [
+        "Use high sugar recovery varieties",
+        "Apply balanced fertilizers based on soil test",
+        "Proper water management crucial",
+        "Harvest at proper maturity for maximum sugar"
+      ]
+    },
+    {
+      "name": "Rice",
+      "avg_yield": 42,
+      "market_price": 2400,
+      "cost_of_cultivation": 52000,
+      "tips": [
+        "Use water-saving techniques like SRI",
+        "Apply nitrogen in split doses",
+        "Control weeds in first 30 days",
+        "Use certified quality seeds"
+      ]
+    },
+    {
+      "name": "Groundnut",
+      "avg_yield": 22,
+      "market_price": 4600,
+      "cost_of_cultivation": 62000,
+      "tips": [
+        "Use bold seeded varieties",
+        "Apply lime in acidic soils",
+        "Proper crop rotation prevents diseases",
+        "Dig when leaves turn yellow"
+      ]
+    },
+    {
+      "name": "Vegetables",
+      "avg_yield": 30,
+      "market_price": 2500,
+      "cost_of_cultivation": 55000,
+      "tips": [
+        "Use hybrid varieties for better yields",
+        "Implement protected cultivation when possible",
+        "Integrated pest management essential",
+        "Market through direct channels for better prices"
+      ]
+    }
+  ],
+  "sangli": [
+    {
+      "name": "Sugarcane",
+      "avg_yield": 88,
+      "market_price": 3150,
+      "cost_of_cultivation": 128000,
+      "tips": [
+        "Use high-yielding varieties like CO-0238",
+        "Apply organic manure for soil health",
+        "Follow proper irrigation scheduling",
+        "Inter cropping with turmeric increases income"
+      ]
+    },
+    {
+      "name": "Grapes",
+      "avg_yield": 16,
+      "market_price": 6500,
+      "cost_of_cultivation": 160000,
+      "tips": [
+        "Use export quality varieties",
+        "Implement canopy management",
+        "Follow proper pruning schedule",
+        "Export to international markets for better prices"
+      ]
+    },
+    {
+      "name": "Pomegranate",
+      "avg_yield": 12,
+      "market_price": 8000,
+      "cost_of_cultivation": 100000,
+      "tips": [
+        "Use improved varieties like Bhagawa",
+        "Apply micronutrients regularly",
+        "Proper training and pruning essential",
+        "Export quality grading increases profits"
+      ]
+    },
+    {
+      "name": "Turmeric",
+      "avg_yield": 28,
+      "market_price": 8500,
+      "cost_of_cultivation": 130000,
+      "tips": [
+        "Use high curcumin varieties",
+        "Apply organic manure before planting",
+        "Proper drying and curing essential",
+        "Processing into powder adds value"
+      ]
+    }
+  ]
+}

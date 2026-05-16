@@ -1,0 +1,9 @@
+{
+  "pune": ["Sugarcane", "Onion", "Tomato", "Maize", "Wheat"],
+  "kolhapur": ["Sugarcane", "Rice", "Soybean", "Groundnut", "Turmeric"],
+  "nashik": ["Grapes", "Onion", "Tomato", "Maize", "Flowers"],
+  "nagpur": ["Orange", "Cotton", "Tur", "Soybean", "Wheat"],
+  "ahmednagar": ["Bajra", "Pulses", "Sugarcane", "Jowar", "Maize"],
+  "satara": ["Strawberry", "Sugarcane", "Ginger", "Rice", "Vegetables"],
+  "sangli": ["Turmeric", "Grapes", "Sugarcane", "Pomegranate", "Flowers"]
+}
